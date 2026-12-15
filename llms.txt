@@ -1,0 +1,19 @@
+# storefront-media-metadata-index-image-metadata-index-devtool
+
+> A Python service that indexes storefront images from real metadata and inventories their storage bucket.
+
+## What this repository proves
+
+User outcome: Turns image metadata into a clear catalog resize decision while listing the backing media bucket.
+Use case: storefront media indexing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url: str = "https://api.infrai.cc"`
+
+Infrai capabilities used: image.metadata, storage.bucket.create, storage.object.list
+Runnable entry points: see README.md
+Verification sources: `tests/test_media_index_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
